@@ -10,15 +10,15 @@
     "C": 0.2,
     "Shell": 0
   },
-  "commits": 468,
+  "commits": 469,
   "has_release": true,
   "latest_release": "v1.0.0",
   "default_branch": "main",
-  "commit_hash": "98a3acccea366e924932175d1a4fae85c892b770",
+  "commit_hash": "7a9fb26c1ee929f91864dd67b45d042518b07c14",
   "readme": {
     "zh": "readme_zh.md",
     "en": "readme_en.md"
   },
   "screenshot": "assets/screenshot.jpg",
-  "updated_at": "2026-11-29T18:19:04.668Z"
+  "updated_at": "2026-12-10T18:23:16.490Z"
 }
