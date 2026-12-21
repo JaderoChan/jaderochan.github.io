@@ -7,15 +7,15 @@
     "C++": 96.5,
     "CMake": 3.5
   },
-  "commits": 342,
+  "commits": 343,
   "has_release": true,
   "latest_release": "v2.1.7",
   "default_branch": "main",
-  "commit_hash": "14d39652104714c8d14025b8ed950bc44ccbfbb9",
+  "commit_hash": "03407ee1e9ec127c97b4a28c01af4d0ea251d38c",
   "readme": {
     "zh": "readme_zh.md",
     "en": "readme_en.md"
   },
   "screenshot": null,
-  "updated_at": "2026-11-17T12:22:50.940Z"
+  "updated_at": "2026-12-21T12:22:23.490Z"
 }
