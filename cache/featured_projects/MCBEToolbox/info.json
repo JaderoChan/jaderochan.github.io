@@ -4,21 +4,23 @@
   "forks": 0,
   "language": "C++",
   "language_breakdown": {
-    "C++": 96.3,
-    "CMake": 2,
+    "C++": 94.6,
+    "CMake": 2.6,
     "Python": 1.4,
+    "PowerShell": 0.9,
+    "Inno Setup": 0.2,
     "C": 0.2,
-    "Shell": 0
+    "Shell": 0.1
   },
-  "commits": 471,
+  "commits": 481,
   "has_release": true,
-  "latest_release": "v1.0.0",
+  "latest_release": "v1.0.4",
   "default_branch": "main",
-  "commit_hash": "d3012b460d01558c9311302468e0ef0c651c76b0",
+  "commit_hash": "372f55ee07729a1be70403773fd39fa3ef8696d0",
   "readme": {
     "zh": "readme_zh.md",
     "en": "readme_en.md"
   },
   "screenshot": "assets/screenshot.jpg",
-  "updated_at": "2026-12-19T18:16:52.667Z"
+  "updated_at": "2026-12-22T12:21:21.585Z"
 }
