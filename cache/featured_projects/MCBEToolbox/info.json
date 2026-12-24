@@ -5,22 +5,22 @@
   "language": "C++",
   "language_breakdown": {
     "C++": 94.6,
-    "CMake": 2.7,
+    "CMake": 2.6,
     "Python": 1.4,
     "PowerShell": 0.9,
     "Inno Setup": 0.2,
     "C": 0.2,
     "Shell": 0.1
   },
-  "commits": 488,
+  "commits": 495,
   "has_release": true,
   "latest_release": "v1.0.4",
   "default_branch": "main",
-  "commit_hash": "8db8d64930fc9987152c0fae86dc63918a454e76",
+  "commit_hash": "c77dc4107ebb5ca7784300bba01258b4727569c5",
   "readme": {
     "zh": "readme_zh.md",
     "en": "readme_en.md"
   },
   "screenshot": "assets/screenshot.jpg",
-  "updated_at": "2026-12-23T12:21:38.426Z"
+  "updated_at": "2026-12-24T00:33:40.328Z"
 }
