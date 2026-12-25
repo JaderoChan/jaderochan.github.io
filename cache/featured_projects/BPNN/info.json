@@ -8,15 +8,15 @@
     "C": 45.3,
     "CMake": 3
   },
-  "commits": 32,
+  "commits": 33,
   "has_release": true,
   "latest_release": "v1.3.0",
   "default_branch": "main",
-  "commit_hash": "4bab19de5739e570aaa2369e8b5fac97ee2f617d",
+  "commit_hash": "8ddf860eba59098de64a059229a0560c6e0546c4",
   "readme": {
     "zh": "readme_zh.md",
     "en": "readme_en.md"
   },
   "screenshot": "assets/screenshot.jpg",
-  "updated_at": "2026-08-20T07:04:16.398Z"
+  "updated_at": "2026-12-25T18:18:53.063Z"
 }

@@ -9,15 +9,15 @@
     "Shell": 1.6,
     "Batchfile": 1
   },
-  "commits": 186,
+  "commits": 191,
   "has_release": true,
   "latest_release": "v2.1.6",
   "default_branch": "main",
-  "commit_hash": "0de113ba6267b2d98522801efd0684655bdbea58",
+  "commit_hash": "1e6aeab233a9cad81ad959932b7b52c713847814",
   "readme": {
     "zh": "readme_zh.md",
     "en": "readme_en.md"
   },
   "screenshot": null,
-  "updated_at": "2026-09-16T18:28:04.655Z"
+  "updated_at": "2026-12-25T18:18:50.919Z"
 }
